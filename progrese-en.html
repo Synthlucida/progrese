@@ -304,6 +304,8 @@
   }
   .back-link:hover{color:var(--amber); border-color:var(--amber);}
   .back-link:focus-visible{outline:2px solid var(--amber); outline-offset:2px;}
+  .pg-link{color:var(--teal) !important;}
+  .pg-link:hover{color:var(--amber) !important;}
 
   /* Home button — a fixed floating badge pinned to the bottom corner of
      the viewport, completely outside the page flow, so it never crowds
@@ -585,7 +587,10 @@
 <div class="wrap">
 
   <div class="top-row">
-    <a href="https://synthlucida.com/" class="back-link">← back to synthlucida.com</a>
+    <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+      <a href="https://synthlucida.com/" class="back-link">← back to synthlucida.com</a>
+      <a href="https://synthlucida.com/piano-generator-landing.html" class="back-link pg-link" target="_blank" rel="noopener">🎼 Piano Generator</a>
+    </div>
     <div class="lang-switch">
       <a href="https://synthlucida.com/progrese/progrese-en.html" class="active">EN</a>
       <span class="sep">/</span>

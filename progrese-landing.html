@@ -196,6 +196,8 @@
   }
   .back-link:hover{color:var(--amber); border-color:var(--amber);}
   .back-link:focus-visible{outline:2px solid var(--amber); outline-offset:2px;}
+  .pg-link{color:var(--teal) !important;}
+  .pg-link:hover{color:var(--amber) !important;}
 
   .top-actions{display:flex; align-items:center; gap:16px; flex-wrap:wrap;}
   .lang-switch{display:flex; align-items:center; gap:6px; font-size:11px; letter-spacing:0.04em; font-family: ui-monospace, monospace;}
@@ -404,6 +406,9 @@
   }
   .promo-btn:hover{filter:brightness(1.08);}
   .promo-btn:focus-visible{outline:2px solid var(--teal); outline-offset:2px;}
+  .promo-btns{display:flex; flex-wrap:wrap; gap:8px; flex-shrink:0;}
+  .promo-btn.ghost{background:transparent; color:var(--teal);}
+  .promo-btn.ghost:hover{background:rgba(255,255,255,0.06);}
 
   /* footer */
   footer{text-align:center; color:var(--text-dim); font-size:11px; padding:40px 0 96px; line-height:1.6; font-family: ui-monospace, monospace;}
@@ -433,6 +438,7 @@
     .cta-band{padding:32px 18px;}
     .promo{flex-direction:column; align-items:flex-start;}
     .promo-btn{width:100%; text-align:center;}
+    .promo-btns{width:100%; flex-direction:column;}
 
   }
   @media (max-width:420px){
@@ -455,6 +461,7 @@
         <span class="name">PROG<b>RESE</b></span>
       </a>
       <div class="top-actions">
+        <a href="https://synthlucida.com/piano-generator-landing.html" class="back-link pg-link">🎼 Piano Generator</a>
         <a href="https://synthlucida.com/" class="back-link">← synthlucida.com</a>
         <div class="lang-switch">
           <a href="https://synthlucida.com/progrese/progrese-landing.html" class="active">EN</a>
@@ -827,6 +834,16 @@
         <h2>Ready to give it a try?</h2>
         <p>No sign-up, no waiting — open the generator and you'll have your first progression in moments.</p>
         <a class="btn primary" href="https://synthlucida.com/progrese/progrese-en.html">Launch Progrese, free →</a>
+      </div>
+      <div class="promo" style="margin-top:18px;">
+        <div class="promo-text">
+          <h3>Want more? <span>Piano Generator</span></h3>
+          <p>A complete Windows application that does far more than Progrese: it composes full multi-track piano tracks, finishes your own MIDI ideas, learns your style, and you drag the MIDI straight into Ableton or any DAW. One-time purchase.</p>
+        </div>
+        <div class="promo-btns">
+          <a class="promo-btn" href="https://uklidnito.gumroad.com/l/pianogenerator" target="_blank" rel="noopener">Buy on Gumroad →</a>
+          <a class="promo-btn ghost" href="https://synthlucida.com/piano-generator-landing.html">About the app</a>
+        </div>
       </div>
     </div>
   </section>
